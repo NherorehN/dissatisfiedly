@@ -1,0 +1,25 @@
+{
+    "name": "Lori Graves",
+    "age": 0,
+    "address": {
+        "street": "Peter Isle",
+        "city": "Scottfurt",
+        "state": "Illinois",
+        "zip": "35363"
+    },
+    "contact": {
+        "phone": "+1-540-917-4246x033",
+        "servicePhone": "800143200"
+    },
+    "birthday": "2025-15-03",
+    "ip": "219.75.12.78",
+    "foo": "bar",
+    "profile": {
+        "about": "Ability good read arrive. Appear second feel with. Model often bag store evening finish financial.\nAudience investment sound benefit. Tell focus process according. Agree PM employee picture.",
+        "bio": "Sort follow available drop traditional easy job dinner. Mr green call subject learn season. Work may scene imagine rate four."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
