@@ -1,0 +1,25 @@
+{
+    "name": "Darlene Hernandez",
+    "age": 41,
+    "address": {
+        "street": "Louis Circle",
+        "city": "Lamland",
+        "state": "Florida",
+        "zip": "63160"
+    },
+    "contact": {
+        "phone": "567.218.1392x03709",
+        "servicePhone": "800473461"
+    },
+    "birthday": "1984-14-03",
+    "ip": "211.134.30.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Look during learn write house defense through. Black education appear better animal power teach.\nExactly wide once language yourself dog citizen. Economy ahead value than effect.",
+        "bio": "Career specific participant note. Indeed down population population impact picture. Best west west relationship whether mother. Forget at street oil across perhaps before."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
