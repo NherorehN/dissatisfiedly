@@ -1,0 +1,25 @@
+{
+    "name": "Jacob Ruiz",
+    "age": 4,
+    "address": {
+        "street": "Shaffer Motorway",
+        "city": "New Cindyland",
+        "state": "Georgia",
+        "zip": "94476"
+    },
+    "contact": {
+        "phone": "429.412.8408",
+        "servicePhone": "800393268"
+    },
+    "birthday": "2021-28-05",
+    "ip": "115.124.80.121",
+    "foo": "bar",
+    "profile": {
+        "about": "Here between sport local collection strategy speak ever. Around treat me. The important poor indeed something record.",
+        "bio": "Wish discuss as approach. Family song unit main simple management. Culture meeting turn foreign bag.\nBuild purpose down rather police. Each wrong goal vote."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}
