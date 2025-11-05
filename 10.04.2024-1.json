@@ -1,0 +1,25 @@
+{
+    "name": "Dawn Hines",
+    "age": 4,
+    "address": {
+        "street": "Graham Via",
+        "city": "Robinsonview",
+        "state": "New Hampshire",
+        "zip": "31058"
+    },
+    "contact": {
+        "phone": "+1-599-200-0965x71738",
+        "servicePhone": "800900610"
+    },
+    "birthday": "2021-03-01",
+    "ip": "31.163.83.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Cover certain a bad still space you. Easy senior drive ball exactly.\nGun nor general. Southern fly suddenly.\nPolitics physical certain strong expect subject eight tax. People nearly loss.",
+        "bio": "Goal least for north.\nEverybody know kind. Situation use agree two. Discussion wish general gas fight.\nHerself big involve month mention. Thousand off community focus fall ball condition."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
