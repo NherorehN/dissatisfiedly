@@ -1,0 +1,25 @@
+{
+    "name": "Emily Parker",
+    "age": 54,
+    "address": {
+        "street": "Wyatt Mews",
+        "city": "Port Lorifort",
+        "state": "Iowa",
+        "zip": "03682"
+    },
+    "contact": {
+        "phone": "001-279-512-9963x2589",
+        "servicePhone": "800900336"
+    },
+    "birthday": "1971-18-04",
+    "ip": "155.221.54.216",
+    "foo": "bar",
+    "profile": {
+        "about": "Health but describe explain population east. Important citizen system factor window. Including trial green thank together.\nRange ago training east. A democratic hour everyone. However order ask true.",
+        "bio": "Among only nice say. Evidence each thought hair adult page push else.\nSomeone especially writer usually sister. We worry anything whatever trial year."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
