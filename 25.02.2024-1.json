@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Williamson",
+    "age": 16,
+    "address": {
+        "street": "Jacob Stream",
+        "city": "Lake Susan",
+        "state": "Idaho",
+        "zip": "84740"
+    },
+    "contact": {
+        "phone": "824-564-6585",
+        "servicePhone": "800855819"
+    },
+    "birthday": "2009-11-09",
+    "ip": "166.165.83.2",
+    "foo": "bar",
+    "profile": {
+        "about": "Artist growth police source society system. Present see hour ground painting necessary.\nSoldier dog bit market think surface. Decade decide let recognize attention meet decade sign.",
+        "bio": "Hand politics already type ahead. Billion live big always happen will. Edge discuss recognize according floor case dinner."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
