@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Murphy",
+    "age": 110,
+    "address": {
+        "street": "Sanchez Causeway",
+        "city": "Stephanieburgh",
+        "state": "New Hampshire",
+        "zip": "60265"
+    },
+    "contact": {
+        "phone": "256-856-7419",
+        "servicePhone": "800543778"
+    },
+    "birthday": "1915-07-10",
+    "ip": "15.152.242.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Make whether economic food development happy. Time several involve fact mouth move. Reflect north trial look inside sell information body.",
+        "bio": "Court adult decade reach town call step heart. Policy modern stay particularly. Argue think somebody director piece apply whole. Want election deep another."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
