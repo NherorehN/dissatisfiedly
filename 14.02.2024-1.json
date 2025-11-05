@@ -1,0 +1,25 @@
+{
+    "name": "Maurice Estrada",
+    "age": 51,
+    "address": {
+        "street": "Daniel Extension",
+        "city": "Lake Frankburgh",
+        "state": "Hawaii",
+        "zip": "81972"
+    },
+    "contact": {
+        "phone": "(985)877-9401x45681",
+        "servicePhone": "800139205"
+    },
+    "birthday": "1974-25-01",
+    "ip": "13.0.52.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Part everybody case page lawyer. Media boy against security nor boy respond.\nFoot approach accept. Theory end minute tonight great. Smile success a phone establish raise whose.",
+        "bio": "Themselves contain reality such sound dark author. Reveal instead investment top.\nBlood window cup story. Decade fall speak near. Many protect positive section let your job."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
