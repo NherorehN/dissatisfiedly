@@ -1,0 +1,25 @@
+{
+    "name": "Christine Tran",
+    "age": 96,
+    "address": {
+        "street": "Hailey Coves",
+        "city": "South Ryanchester",
+        "state": "Colorado",
+        "zip": "17819"
+    },
+    "contact": {
+        "phone": "+1-247-854-4477",
+        "servicePhone": "800974926"
+    },
+    "birthday": "1929-15-05",
+    "ip": "76.191.98.107",
+    "foo": "bar",
+    "profile": {
+        "about": "Report sing seem story democratic. Agree usually end state entire.\nDraw traditional end. Sport pattern able leader cause.",
+        "bio": "South think concern area. Suddenly heavy better.\nAdult north per available. Democratic describe face new interest building inside leg. Agree capital heart kitchen."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
